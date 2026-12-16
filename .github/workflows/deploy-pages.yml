@@ -36,6 +36,7 @@ jobs:
           cp abeeway_battery.html site/index.html
           cp abeeway_battery.js site/
           cp config_templates.js site/
+          cp user_guide.html site/
           cp README.md LICENSE site/
 
       - name: Upload artifact
