@@ -3,7 +3,7 @@ const { calculate_battery_life_time } = require('./abeeway_battery.js');
 let input = {
 
     product: 'smart_badge',            // industrial|compact|micro|smart_badge|combo_tracker
-    tx_power: '_14dBm_',               // _14dBm_|_17dBm_|_19dBm_
+    tx_power: 14,                      // LoRa TX power [dBm] (14–22)
     sf: 10,                            // 7|8|9|10|11|12
     battery_capacity_mah: 1300,        // practical battery capacity [mAh]
     annual_discharge_pct: 2.4,         // annual self-discharge rate [%] (2.4 = mixed industrial)
@@ -55,7 +55,7 @@ let input = {
     recovery_beacon: {
         interval_min: 0,               // 0 = disabled
         sf: 12,
-        tx_power: '_19dBm_',
+        tx_power: 19,
     },
 
 };
